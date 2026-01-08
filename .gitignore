@@ -1,0 +1,6 @@
+.venv/
+dataset/
+*.png
+*.jpg
+__pycache__/
+
